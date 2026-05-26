@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoDM – Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <span>AutoDM</span>
+    <button class="small" onclick="logout()">Log out</button>
+  </div>
+
+  <!-- Connect Instagram -->
+  <div class="card" id="connect-section">
+    <h2>Connect Instagram</h2>
+    <p class="sub" id="ig-status">Not connected</p>
+    <button onclick="connectInstagram()">Connect Instagram account</button>
+  </div>
+
+  <!-- Add rule -->
+  <div class="card">
+    <h2>Add keyword rule</h2>
+    <input type="text" id="keyword" placeholder='Keyword (e.g. "guide")' />
+    <textarea id="dm-msg" placeholder="DM message to send..." rows="3"></textarea>
+    <button onclick="addRule()">Add rule</button>
+  </div>
+
+  <!-- Active rules -->
+  <div class="card">
+    <h2>Active rules</h2>
+    <div id="rules-list"><p class="sub">No rules yet.</p></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
